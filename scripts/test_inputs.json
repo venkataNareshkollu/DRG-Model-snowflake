@@ -1,0 +1,502 @@
+[
+  {
+    "case_id": "TC01",
+    "pdx": "Z940",
+    "sdx": [],
+    "poa": {},
+    "pcs": [],
+    "age": 45,
+    "sex": "F",
+    "discharge_disposition": "01"
+  },
+  {
+    "case_id": "TC02",
+    "pdx": "Z9649",
+    "sdx": [],
+    "poa": {},
+    "pcs": [],
+    "age": 55,
+    "sex": "M",
+    "discharge_disposition": "01"
+  },
+  {
+    "case_id": "TC03",
+    "pdx": "Z969",
+    "sdx": [],
+    "poa": {},
+    "pcs": [],
+    "age": 60,
+    "sex": "M",
+    "discharge_disposition": "01"
+  },
+  {
+    "case_id": "TC04",
+    "pdx": "Z9989",
+    "sdx": [],
+    "poa": {},
+    "pcs": [],
+    "age": 35,
+    "sex": "F",
+    "discharge_disposition": "01"
+  },
+  {
+    "case_id": "TC05",
+    "pdx": "Z940",
+    "sdx": [],
+    "poa": {},
+    "pcs": ["02YA0Z0"],
+    "age": 50,
+    "sex": "M",
+    "discharge_disposition": "01"
+  },
+  {
+    "case_id": "TC06",
+    "pdx": "Z9649",
+    "sdx": [],
+    "poa": {},
+    "pcs": ["0TY00Z0"],
+    "age": 52,
+    "sex": "F",
+    "discharge_disposition": "01"
+  },
+  {
+    "case_id": "TC07",
+    "pdx": "I21.3",
+    "sdx": ["I50.9"],
+    "poa": {"I50.9": "Y"},
+    "pcs": ["027034Z"],
+    "age": 72,
+    "sex": "M",
+    "discharge_disposition": "01"
+  },
+  {
+    "case_id": "TC08",
+    "pdx": "I25.110",
+    "sdx": [],
+    "poa": {},
+    "pcs": ["027134Z"],
+    "age": 70,
+    "sex": "M",
+    "discharge_disposition": "01"
+  },
+  {
+    "case_id": "TC09",
+    "pdx": "I63.9",
+    "sdx": [],
+    "poa": {},
+    "pcs": ["00B70ZZ"],
+    "age": 66,
+    "sex": "F",
+    "discharge_disposition": "01"
+  },
+  {
+    "case_id": "TC10",
+    "pdx": "K80.00",
+    "sdx": [],
+    "poa": {},
+    "pcs": ["0FT44ZZ"],
+    "age": 50,
+    "sex": "F",
+    "discharge_disposition": "01"
+  },
+  {
+    "case_id": "TC11",
+    "pdx": "M16.11",
+    "sdx": [],
+    "poa": {},
+    "pcs": ["0SR90J9"],
+    "age": 68,
+    "sex": "M",
+    "discharge_disposition": "01"
+  },
+  {
+    "case_id": "TC12",
+    "pdx": "M17.11",
+    "sdx": [],
+    "poa": {},
+    "pcs": ["0SRS0JZ"],
+    "age": 70,
+    "sex": "F",
+    "discharge_disposition": "01"
+  },
+  {
+    "case_id": "TC13",
+    "pdx": "D12.6",
+    "sdx": [],
+    "poa": {},
+    "pcs": ["0DBN8ZZ"],
+    "age": 58,
+    "sex": "M",
+    "discharge_disposition": "01"
+  },
+  {
+    "case_id": "TC14",
+    "pdx": "K57.32",
+    "sdx": [],
+    "poa": {},
+    "pcs": ["0D1B0Z4"],
+    "age": 62,
+    "sex": "F",
+    "discharge_disposition": "01"
+  },
+  {
+    "case_id": "TC15",
+    "pdx": "S72.001A",
+    "sdx": [],
+    "poa": {},
+    "pcs": ["0QS606Z"],
+    "age": 77,
+    "sex": "F",
+    "discharge_disposition": "01"
+  },
+  {
+    "case_id": "TC16",
+    "pdx": "G81.90",
+    "sdx": [],
+    "poa": {},
+    "pcs": ["0016070"],
+    "age": 64,
+    "sex": "M",
+    "discharge_disposition": "01"
+  },
+  {
+    "case_id": "TC17",
+    "pdx": "I74.9",
+    "sdx": [],
+    "poa": {},
+    "pcs": ["04V03DZ"],
+    "age": 71,
+    "sex": "M",
+    "discharge_disposition": "01"
+  },
+  {
+    "case_id": "TC18",
+    "pdx": "I34.0",
+    "sdx": [],
+    "poa": {},
+    "pcs": ["02RG08Z"],
+    "age": 69,
+    "sex": "F",
+    "discharge_disposition": "01"
+  },
+  {
+    "case_id": "TC19",
+    "pdx": "I73.9",
+    "sdx": [],
+    "poa": {},
+    "pcs": ["047K0DZ"],
+    "age": 73,
+    "sex": "M",
+    "discharge_disposition": "01"
+  },
+  {
+    "case_id": "TC20",
+    "pdx": "I21.3",
+    "sdx": [],
+    "poa": {},
+    "pcs": ["021109W"],
+    "age": 68,
+    "sex": "M",
+    "discharge_disposition": "01"
+  },
+  {
+    "case_id": "TC21",
+    "pdx": "I21.3",
+    "sdx": ["I50.9"],
+    "poa": {"I50.9": "Y"},
+    "pcs": ["027034Z"],
+    "age": 72,
+    "sex": "M",
+    "discharge_disposition": "01"
+  },
+  {
+    "case_id": "TC22",
+    "pdx": "I21.3",
+    "sdx": ["I50.9"],
+    "poa": {"I50.9": "N"},
+    "pcs": ["027034Z"],
+    "age": 72,
+    "sex": "M",
+    "discharge_disposition": "01"
+  },
+  {
+    "case_id": "TC23",
+    "pdx": "I21.3",
+    "sdx": ["I50.9", "J85.1"],
+    "poa": {"I50.9": "Y", "J85.1": "N"},
+    "pcs": ["027034Z"],
+    "age": 72,
+    "sex": "M",
+    "discharge_disposition": "01"
+  },
+  {
+    "case_id": "TC24",
+    "pdx": "I21.3",
+    "sdx": ["I50.9"],
+    "poa": {"I50.9": "Y"},
+    "pcs": ["027034Z"],
+    "age": 72,
+    "sex": "M",
+    "discharge_disposition": "01"
+  },
+  {
+    "case_id": "TC25",
+    "pdx": "I21.3",
+    "sdx": ["I50.9"],
+    "poa": {"I50.9": "Y"},
+    "pcs": ["027034Z"],
+    "age": 72,
+    "sex": "M",
+    "discharge_disposition": "01"
+  },
+  {
+    "case_id": "TC26",
+    "pdx": "J18.9",
+    "sdx": [],
+    "poa": {},
+    "pcs": [],
+    "age": 67,
+    "sex": "M",
+    "discharge_disposition": "01"
+  },
+  {
+    "case_id": "TC27",
+    "pdx": "A41.9",
+    "sdx": [],
+    "poa": {},
+    "pcs": [],
+    "age": 70,
+    "sex": "F",
+    "discharge_disposition": "01"
+  },
+  {
+    "case_id": "TC28",
+    "pdx": "G35",
+    "sdx": [],
+    "poa": {},
+    "pcs": [],
+    "age": 48,
+    "sex": "F",
+    "discharge_disposition": "01"
+  },
+  {
+    "case_id": "TC29",
+    "pdx": "K52.9",
+    "sdx": [],
+    "poa": {},
+    "pcs": [],
+    "age": 54,
+    "sex": "M",
+    "discharge_disposition": "01"
+  },
+  {
+    "case_id": "TC30",
+    "pdx": "J44.1",
+    "sdx": ["I50.9"],
+    "poa": {"I50.9": "Y"},
+    "pcs": [],
+    "age": 69,
+    "sex": "M",
+    "discharge_disposition": "01"
+  },
+  {
+    "case_id": "TC31",
+    "pdx": "K70.30",
+    "sdx": ["J85.1"],
+    "poa": {"J85.1": "Y"},
+    "pcs": [],
+    "age": 62,
+    "sex": "F",
+    "discharge_disposition": "01"
+  },
+  {
+    "case_id": "TC32",
+    "pdx": "G40.909",
+    "sdx": [],
+    "poa": {},
+    "pcs": [],
+    "age": 58,
+    "sex": "M",
+    "discharge_disposition": "01"
+  },
+  {
+    "case_id": "TC33",
+    "pdx": "I50.9",
+    "sdx": [],
+    "poa": {},
+    "pcs": [],
+    "age": 74,
+    "sex": "F",
+    "discharge_disposition": "01"
+  },
+  {
+    "case_id": "TC34",
+    "pdx": "J18.9",
+    "sdx": ["J85.1"],
+    "poa": {"J85.1": "Y"},
+    "pcs": [],
+    "age": 67,
+    "sex": "M",
+    "discharge_disposition": "01"
+  },
+  {
+    "case_id": "TC35",
+    "pdx": "J18.9",
+    "sdx": ["J85.1"],
+    "poa": {"J85.1": "N"},
+    "pcs": [],
+    "age": 67,
+    "sex": "M",
+    "discharge_disposition": "01"
+  },
+  {
+    "case_id": "TC36",
+    "pdx": "I21.3",
+    "sdx": ["I50.9"],
+    "poa": {"I50.9": "N"},
+    "pcs": [],
+    "age": 72,
+    "sex": "M",
+    "discharge_disposition": "01"
+  },
+  {
+    "case_id": "TC37",
+    "pdx": "I21.3",
+    "sdx": ["I50.9", "J85.1"],
+    "poa": {"I50.9": "Y", "J85.1": "Y"},
+    "pcs": [],
+    "age": 72,
+    "sex": "M",
+    "discharge_disposition": "01"
+  },
+  {
+    "case_id": "TC38",
+    "pdx": "O13.4",
+    "sdx": ["Z370"],
+    "poa": {"Z370": "Y"},
+    "pcs": ["10E0XZZ", "0KQM0ZZ"],
+    "age": 30,
+    "sex": "M",
+    "discharge_disposition": "01"
+  },
+  {
+    "case_id": "TC39",
+    "pdx": "O80",
+    "sdx": [],
+    "poa": {},
+    "pcs": [],
+    "age": 30,
+    "sex": "M",
+    "discharge_disposition": "01"
+  },
+  {
+    "case_id": "TC40",
+    "pdx": "J18.9",
+    "sdx": [],
+    "poa": {},
+    "pcs": [],
+    "age": 0,
+    "sex": "F",
+    "discharge_disposition": "01"
+  },
+  {
+    "case_id": "TC41",
+    "pdx": "Z38.00",
+    "sdx": [],
+    "poa": {},
+    "pcs": [],
+    "age": 365,
+    "sex": "M",
+    "discharge_disposition": "01"
+  },
+  {
+    "case_id": "TC42",
+    "pdx": "I21.3",
+    "sdx": [],
+    "poa": {},
+    "pcs": ["ZZZ9999"],
+    "age": 72,
+    "sex": "M",
+    "discharge_disposition": "01"
+  },
+  {
+    "case_id": "TC43",
+    "pdx": "O13.4",
+    "sdx": ["Z370"],
+    "poa": {"Z370": "Y"},
+    "pcs": ["027034Z"],
+    "age": 30,
+    "sex": "F",
+    "discharge_disposition": "01"
+  },
+  {
+    "case_id": "TC44",
+    "pdx": "I21.3",
+    "sdx": [],
+    "poa": {},
+    "pcs": ["027034Z"],
+    "age": 72,
+    "sex": "M",
+    "discharge_disposition": "01"
+  },
+  {
+    "case_id": "TC45",
+    "pdx": "I21.3",
+    "sdx": ["I50.9"],
+    "poa": {"I50.9": "Y"},
+    "pcs": ["ZZZ9999"],
+    "age": 72,
+    "sex": "M",
+    "discharge_disposition": "01"
+  },
+  {
+    "case_id": "TC46",
+    "pdx": "O13.4",
+    "sdx": ["Z370"],
+    "poa": {"Z370": "Y"},
+    "pcs": [],
+    "age": 30,
+    "sex": "F",
+    "discharge_disposition": "01"
+  },
+  {
+    "case_id": "TC47",
+    "pdx": "A00",
+    "sdx": [],
+    "poa": {},
+    "pcs": [],
+    "age": 50,
+    "sex": "M",
+    "discharge_disposition": "01"
+  },
+  {
+    "case_id": "TC48",
+    "pdx": "I21.3",
+    "sdx": [],
+    "poa": {},
+    "pcs": [],
+    "age": 50,
+    "sex": "X",
+    "discharge_disposition": "01"
+  },
+  {
+    "case_id": "TC49",
+    "pdx": "O13.4",
+    "sdx": ["Z370"],
+    "poa": {"Z370": "Y"},
+    "pcs": ["10E0XZZ"],
+    "age": 70,
+    "sex": "F",
+    "discharge_disposition": "01"
+  },
+  {
+    "case_id": "TC50",
+    "pdx": "I21.3",
+    "sdx": ["I50.9"],
+    "poa": {"I50.9": "Y"},
+    "pcs": ["027034Z"],
+    "age": 72,
+    "sex": "M",
+    "discharge_disposition": "01"
+  }
+]

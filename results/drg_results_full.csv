@@ -1,0 +1,51 @@
+case_id,expected_status,expected_mdc,expected_path,expected_severity,expected_drg,actual_drg,actual_mdc,actual_path,actual_severity,status,notes,trace_reason
+TC01,OK,,PRE_MDC,,008,008,,PRE_MDC,,PASS,Pre-MDC DX to DRG 008,All demographic constraints satisfied
+TC02,OK,,PRE_MDC,,008,008,,PRE_MDC,,PASS,Pre-MDC DX,All demographic constraints satisfied
+TC03,OK,,PRE_MDC,,008,008,,PRE_MDC,,PASS,Pre-MDC DX,All demographic constraints satisfied
+TC04,OK,,PRE_MDC,,008,999,,MEDICAL,,FAIL,Pre-MDC DX,Medical DRG resolution failed: No NON_CC DRG found in candidate set [951] for MDC 23
+TC05,OK,,PRE_MDC,,008,008,,PRE_MDC,,PASS,Pre-MDC PCS,All demographic constraints satisfied
+TC06,OK,,PRE_MDC,,008,008,,PRE_MDC,,PASS,Pre-MDC PCS,All demographic constraints satisfied
+TC07,OK,05,SURGICAL,CC,VALID_SURGICAL_DRG,232,05,SURGICAL,CC,PASS,PCI DES surgical,All demographic constraints satisfied
+TC08,OK,05,SURGICAL,NON_CC,VALID_SURGICAL_DRG,232,05,SURGICAL,NON_CC,PASS,PCI variant,All demographic constraints satisfied
+TC09,OK,01,SURGICAL,NON_CC,VALID_SURGICAL_DRG,999,,MEDICAL,,FAIL,Neuro surgical,No procedure-to-DRG mappings found for MDC 15 and procedures ['00B70ZZ']
+TC10,OK,07,SURGICAL,NON_CC,VALID_SURGICAL_DRG,419,07,SURGICAL,NON_CC,PASS,Cholecystectomy,All demographic constraints satisfied
+TC11,OK,08,SURGICAL,NON_CC,VALID_SURGICAL_DRG,462,08,SURGICAL,NON_CC,PASS,Hip replacement,All demographic constraints satisfied
+TC12,OK,08,SURGICAL,NON_CC,VALID_SURGICAL_DRG,462,08,SURGICAL,NON_CC,PASS,Knee replacement,All demographic constraints satisfied
+TC13,OK,06,SURGICAL,NON_CC,VALID_SURGICAL_DRG,395,06,MEDICAL,NON_CC,FAIL,GI polyp removal,All demographic constraints satisfied
+TC14,OK,06,SURGICAL,NON_CC,VALID_SURGICAL_DRG,331,06,SURGICAL,NON_CC,PASS,GI resection,All demographic constraints satisfied
+TC15,OK,08,SURGICAL,NON_CC,VALID_SURGICAL_DRG,999,,MEDICAL,,FAIL,Femur repair,Principal diagnosis S72001A does not map to any MDC
+TC16,OK,01,SURGICAL,NON_CC,VALID_SURGICAL_DRG,033,01,SURGICAL,NON_CC,PASS,Neuro shunt,All demographic constraints satisfied
+TC17,OK,05,SURGICAL,NON_CC,VALID_SURGICAL_DRG,999,,MEDICAL,,FAIL,Vascular,No procedure-to-DRG mappings found for MDC 15 and procedures ['04V03DZ']
+TC18,OK,05,SURGICAL,NON_CC,VALID_SURGICAL_DRG,,05,SURGICAL,NON_CC,PASS,Valve,Final DRG resolution failed: No NON_CC DRG found in candidate set [212] for MDC 05
+TC19,OK,05,SURGICAL,NON_CC,VALID_SURGICAL_DRG,254,05,SURGICAL,NON_CC,PASS,Peripheral,All demographic constraints satisfied
+TC20,OK,05,SURGICAL,NON_CC,VALID_SURGICAL_DRG,,05,SURGICAL,NON_CC,PASS,CABG variant,Final DRG resolution failed: No NON_CC DRG found in candidate set [212] for MDC 05
+TC21,OK,05,SURGICAL,CC,VALID_SURGICAL_DRG,232,05,SURGICAL,CC,PASS,PCI with CC,All demographic constraints satisfied
+TC22,OK,05,SURGICAL,NON_CC,VALID_SURGICAL_DRG,232,05,SURGICAL,NON_CC,PASS,PCI with POA=N CC suppressed,All demographic constraints satisfied
+TC23,OK,05,SURGICAL,CC,VALID_SURGICAL_DRG,232,05,SURGICAL,CC,PASS,"PCI with MCC suppressed, CC present",All demographic constraints satisfied
+TC24,OK,05,SURGICAL,NON_CC,VALID_SURGICAL_DRG,232,05,SURGICAL,CC,PASS,PCI non-CC,All demographic constraints satisfied
+TC25,OK,05,SURGICAL,CC,VALID_SURGICAL_DRG,232,05,SURGICAL,CC,PASS,PCI CC,All demographic constraints satisfied
+TC26,OK,04,MEDICAL,NON_CC,VALID_MEDICAL_DRG,976,25,MEDICAL,NON_CC,FAIL,Respiratory,All demographic constraints satisfied
+TC27,OK,18,MEDICAL,NON_CC,VALID_MEDICAL_DRG,976,25,MEDICAL,NON_CC,FAIL,Sepsis,All demographic constraints satisfied
+TC28,OK,01,MEDICAL,NON_CC,VALID_MEDICAL_DRG,999,,MEDICAL,,FAIL,Neuro,Principal diagnosis G35 does not map to any MDC
+TC29,OK,06,MEDICAL,NON_CC,VALID_MEDICAL_DRG,392,06,MEDICAL,NON_CC,PASS,GI,All demographic constraints satisfied
+TC30,OK,04,MEDICAL,CC,VALID_MEDICAL_DRG,191,04,MEDICAL,CC,PASS,Respiratory with CC,All demographic constraints satisfied
+TC31,OK,07,MEDICAL,CC,VALID_MEDICAL_DRG,432,07,MEDICAL,MCC,PASS,GI with MCC,All demographic constraints satisfied
+TC32,OK,01,MEDICAL,NON_CC,VALID_MEDICAL_DRG,101,01,MEDICAL,NON_CC,PASS,Neuro,All demographic constraints satisfied
+TC33,OK,05,MEDICAL,NON_CC,VALID_MEDICAL_DRG,999,,MEDICAL,,FAIL,Heart failure,"Medical DRG resolution failed: No NON_CC DRG found in candidate set [291, 292, 293, 791, 793] for MDC 15"
+TC34,OK,04,MEDICAL,MCC,VALID_MEDICAL_DRG,974,25,MEDICAL,MCC,FAIL,Pneumonia with MCC,All demographic constraints satisfied
+TC35,OK,04,MEDICAL,NON_CC,VALID_MEDICAL_DRG,976,25,MEDICAL,NON_CC,FAIL,Pneumonia POA=N suppresses MCC,All demographic constraints satisfied
+TC36,OK,05,MEDICAL,NON_CC,VALID_MEDICAL_DRG,999,,MEDICAL,,FAIL,AMI with CC suppressed by POA=N,"Medical DRG resolution failed: Ambiguous NON_CC resolution: 2 NON_CC DRGs found. DRGs: [282, 285]"
+TC37,OK,05,MEDICAL,MCC,VALID_MEDICAL_DRG,999,,MEDICAL,,FAIL,Heart failure with MCC,"Medical DRG resolution failed: Ambiguous MCC resolution: 2 MCC DRGs found. DRGs: [280, 283]"
+TC38,EXPECTED_999,14,MEDICAL,NON_CC,999,999,,MEDICAL,,EXPECTED_999,Pregnancy OR missing mapping; unrelated OR disabled,No procedure-to-DRG mappings found for MDC 14 and procedures ['0KQM0ZZ']
+TC39,EXPECTED_999,14,MEDICAL,NON_CC,999,999,14,MEDICAL,NON_CC,EXPECTED_999,OB male -> demographic fail,Male patient cannot be assigned OB DRG 807 (CMS rule violation)
+TC40,EXPECTED_999,04,MEDICAL,NON_CC,999,976,25,MEDICAL,NON_CC,FAIL,Age 0 adult DX -> demographic fail,All demographic constraints satisfied
+TC41,EXPECTED_999,15,MEDICAL,NON_CC,999,999,,MEDICAL,,EXPECTED_999,Neonate age mismatch,Medical DRG resolution failed: No NON_CC DRG found in candidate set [795] for MDC 15
+TC42,EXPECTED_999,05,SURGICAL,NON_CC,999,999,,MEDICAL,,EXPECTED_999,Invalid PCS,"Medical DRG resolution failed: Ambiguous NON_CC resolution: 2 NON_CC DRGs found. DRGs: [282, 285]"
+TC43,EXPECTED_999,14,SURGICAL,NON_CC,999,999,,MEDICAL,,EXPECTED_999,OB with PCI PCS unmapped,No procedure-to-DRG mappings found for MDC 14 and procedures ['027034Z']
+TC44,OK,05,SURGICAL,NON_CC,VALID_SURGICAL_DRG,232,05,SURGICAL,NON_CC,PASS,PCI non-CC,All demographic constraints satisfied
+TC45,EXPECTED_999,05,SURGICAL,CC,999,999,,MEDICAL,,EXPECTED_999,PCI with invalid PCS -> 999,"Medical DRG resolution failed: Ambiguous CC resolution: 2 CC DRGs found. DRGs: [281, 284]"
+TC46,EXPECTED_999,14,MEDICAL,NON_CC,999,999,,MEDICAL,,EXPECTED_999,Pregnancy no PCS mapping,Medical DRG resolution failed: No medical DRG mapping found for principal diagnosis O134 in MDC 14
+TC47,EXPECTED_999,,MEDICAL,NON_CC,999,999,,MEDICAL,,EXPECTED_999,PDx A00 missing MDC,Principal diagnosis A00 does not map to any MDC
+TC48,EXPECTED_999,05,MEDICAL,NON_CC,999,999,,MEDICAL,,EXPECTED_999,Invalid sex value fails demographic,"Medical DRG resolution failed: Ambiguous NON_CC resolution: 2 NON_CC DRGs found. DRGs: [282, 285]"
+TC49,EXPECTED_999,14,SURGICAL,NON_CC,999,999,,MEDICAL,,EXPECTED_999,OB procedure age>55,Medical DRG resolution failed: No medical DRG mapping found for principal diagnosis O134 in MDC 14
+TC50,OK,05,SURGICAL,CC,VALID_SURGICAL_DRG,232,05,SURGICAL,CC,PASS,PCI CC,All demographic constraints satisfied

@@ -1,0 +1,157 @@
+mdc,rank,drg,description
+01,1,020-022,Intracranial Vascular Procedures with Principal Diagnosis Hemorrhage
+01,2,023-024,Craniotomy with Major Device Implant or Acute Complex CNS Principal Diagnosis
+01,3,025-027,Craniotomy and Endovascular Intracranial Procedures
+01,4,028-030,Spinal Procedures
+01,5,031-033,Ventricular Shunt Procedures
+01,6,034-036,Carotid Artery Stent Procedures
+01,7,037-039,Extracranial Procedures
+01,8,040-042,"Peripheral, Cranial Nerve and Other Nervous System Procedures"
+02,1,113-114,Orbital Procedures
+02,2,115,Extraocular Procedures Except Orbit
+02,3,116-117,Intraocular Procedures
+03,1,140-142,Major Head and Neck Procedures
+03,2,143-145,"Other Ear, Nose, Mouth and Throat O.R. Procedures"
+03,3,135-136,Sinus and Mastoid Procedures
+03,4,137-138,Mouth Procedures
+03,5,139,Salivary Gland Procedures
+04,1,163-165,Major Chest Procedures
+04,2,173,Ultrasound Accelerated and Other Thrombolysis with Principal Diagnosis Pulmonary Embolism
+04,3,166-168,Other Respiratory System O.R. Procedures
+05,1,209,Complex Aortic Arch Procedures
+05,2,212,Concomitant Aortic and Mitral Valve Procedures
+05,3,215,Other Heart Assist System Implant
+05,4,216-218,Cardiac Valve and Other Major Cardiothoracic Procedures with Cardiac Catheterization
+05,5,231-232,Coronary Bypass with PTCA
+05,6,275,Cardiac Defibrillator Implant with Cardiac Catheterization
+05,7,317,Concomitant Left Atrial Appendage Closure and Cardiac Ablation
+05,8,219-221,Cardiac Valve and Other Major Cardiothoracic Procedures without Cardiac Catheterization
+05,9,233-234,Coronary Bypass with Cardiac Catheterization or Open Ablation
+05,10,213,Endovascular Abdominal Aorta with Iliac Branch Procedures
+05,11,266-267,Endovascular Cardiac Valve Replacement and Supplement Procedures
+05,12,276-277,Cardiac Defibrillator Implant
+05,13,268-269,Aortic and Heart Assist Procedures Except Pulsation Balloon
+05,14,235-236,Coronary Bypass without Cardiac Catheterization
+05,15,245,AICD Generator Procedures
+05,16,270-272,Other Major Cardiovascular Procedures
+05,17,228-229,Other Cardiothoracic Procedures
+05,18,319-320,Other Endovascular Cardiac Valve Procedures
+05,19,278-279,Ultrasound Accelerated and Other Thrombolysis of Peripheral Vascular Structures
+05,20,323-324,Coronary Intravascular Lithotripsy with Intraluminal Device
+05,21,239-241,Amputation for Circulatory System Disorders Except Upper Limb and Toe
+05,22,265,AICD Lead Procedures
+05,23,273-274,Percutaneous and Other Intracardiac Procedures
+05,24,325,Coronary Intravascular Lithotripsy without Intraluminal Device
+05,25,263,Vein Ligation and Stripping
+05,26,252-254,Other Vascular Procedures
+05,27,359-360,Percutaneous Coronary Atherectomy with Intraluminal Device
+05,28,242-244,Permanent Cardiac Pacemaker Implant
+05,29,260-262,Cardiac Pacemaker Revision Except Device Replacement
+05,30,318,Percutaneous Coronary Atherectomy without Intraluminal Device
+05,31,321-322,Percutaneous Cardiovascular Procedures with Intraluminal Device
+05,32,258-259,Cardiac Pacemaker Device Replacement
+05,33,255-257,Upper Limb and Toe Amputation for Circulatory System Disorders
+05,34,250-251,Percutaneous Cardiovascular Procedures without Intraluminal Device
+05,35,264,Other Circulatory System O.R. Procedures
+06,1,326-328,"Stomach, Esophageal and Duodenal Procedures"
+06,2,329-331,Major Small and Large Bowel Procedures
+06,3,332-334,Rectal Resection
+06,4,335-337,Peritoneal Adhesiolysis
+06,5,344-346,Minor Small and Large Bowel Procedures
+06,6,347-349,Anal and Stomal Procedures
+06,7,350-355,Hernia Procedures
+06,8,356-358,Other Digestive System O.R. Procedures
+07,1,405-407,"Pancreas, Liver and Shunt Procedures"
+07,2,408-410,Biliary Tract Procedures Except Only Cholecystectomy with or without C.D.E.
+07,3,411-419,Cholecystectomy
+07,4,420-422,Hepatobiliary Diagnostic Procedures
+07,5,423-425,Other Hepatobiliary or Pancreas O.R. Procedures
+08,1,426-428,Multiple Level Combined Anterior and Posterior Spinal Fusion Except Cervical
+08,2,429-430,Combined Anterior and Posterior Cervical Spinal Fusion
+08,3,456-458,"Spinal Fusion Except Cervical with Spinal Curvature, Malignancy, Infection or Extensive Fusions"
+08,4,447-448,Multiple Level Spinal Fusion Except Cervical
+08,5,402,Single Level Combined Anterior and Posterior Spinal Fusion Except Cervical
+08,6,463-465,Wound Debridement and Skin Graft Except Hand for Musculoskeletal and Connective Tissue Disorders
+08,7,450-451,Single Level Spinal Fusion Except Cervical
+08,8,466-468,Revision of Hip or Knee Replacement
+08,9,461-462,Bilateral or Multiple Major Joint Procedures of Lower Extremity
+08,10,471-473,Cervical Spinal Fusion
+08,11,474-476,Amputation for Musculoskeletal System and Connective Tissue Disorders
+08,12,483,Major Joint or Limb Reattachment Procedures of Upper Extremities
+08,13,477-479,Biopsies of Musculoskeletal System and Connective Tissue
+08,14,492-494,"Lower Extremity and Humerus Procedures Except Hip, Foot and Femur"
+08,15,498-499,Local Excision and Removal of Internal Fixation Devices of Hip and Femur
+08,16,485-487,Knee Procedures with Principal Diagnosis of Infection
+08,17,521-522,Hip Replacement with Principal Diagnosis of Hip Fracture
+08,18,480-482,Hip and Femur Procedures Except Major Joint
+08,19,518-520,Back and Neck Procedures Except Spinal Fusion or Disc Device or Neurostimulator
+08,20,469-470,Major Hip and Knee Joint Replacement or Reattachment of Lower Extremity or Total Ankle Replacement
+08,21,510-512,"Shoulder, Elbow or Forearm Procedures, Except Major Joint Procedures"
+08,22,503-505,Foot Procedures
+08,23,500-502,Soft Tissue Procedures
+08,24,495-497,Local Excision and Removal of Internal Fixation Devices Except Hip and Femur
+08,25,507-508,Major Shoulder or Elbow Joint Procedures
+08,26,488-489,Knee Procedures without Principal Diagnosis of Infection
+08,27,513-514,"Hand or Wrist Procedures, Except Major Thumb or Joint Procedures"
+08,28,506,Major Thumb or Joint Procedures
+08,29,515-517,Other Musculoskeletal System and Connective Tissue O.R. Procedures
+09,1,573-578,Skin Graft
+09,2,570-572,Skin Debridement
+09,3,579-581,"Other Skin, Subcutaneous Tissue and Breast Procedures"
+09,4,582-583,Mastectomy for Malignancy
+09,5,584-585,"Breast Biopsy, Local Excision and Other Breast Procedures"
+10,1,616-618,"Amputation of Lower Limb for Endocrine, Nutritional and Metabolic Disorders"
+10,2,619-621,O.R. Procedures for Obesity
+10,3,614-615,Adrenal and Pituitary Procedures
+10,4,622-624,"Skin Grafts and Wound Debridement for Endocrine, Nutritional and Metabolic Disorders"
+10,5,625-627,"Thyroid, Parathyroid and Thyroglossal Procedures"
+10,6,628-630,"Other Endocrine, Nutritional and Metabolic O.R. Procedures"
+11,1,650-651,Kidney Transplant with Hemodialysis
+11,2,652,Kidney Transplant
+11,3,653-655,Major Bladder Procedures
+11,4,656-661,Kidney and Ureter Procedures
+11,5,662-664,Minor Bladder Procedures
+11,6,665-667,Prostatectomy
+11,7,668-670,Transurethral Procedures
+11,8,671-672,Urethral Procedures
+11,9,673-675,Other Kidney and Urinary Tract Procedures
+12,1,707-708,Major Male Pelvic Procedures
+12,2,709-710,Penis Procedures
+12,3,711-712,Testes Procedures
+12,4,713-714,Transurethral Prostatectomy
+12,5,715-718,Other Male Reproductive System O.R. Procedures
+13,1,734-735,"Pelvic Evisceration, Radical Hysterectomy and Radical Vulvectomy"
+13,2,736-741,Uterine and Adnexa Procedures
+13,3,742-743,Uterine and Adnexa Procedures for Non-Malignancy
+13,4,744-745,"D&C, Conization, Laparoscopy and Tubal Interruption"
+13,5,746-747,"Vagina, Cervix and Vulva Procedures"
+13,6,748,Female Reproductive System Reconstructive Procedures
+13,7,749-750,Other Female Reproductive System O.R. Procedures
+14,1,783-785,Cesarean Section with Sterilization
+14,2,786-788,Cesarean Section without Sterilization
+14,3,768,Vaginal Delivery with O.R. Procedures Except Sterilization and/or D&C
+14,4,796-798,Vaginal Delivery with Sterilization and/or D&C
+14,5,770,"Abortion with D&C, Aspiration Curettage or Hysterotomy"
+14,6,817-819,Other Antepartum Diagnoses with O.R. Procedures
+14,7,769,Postpartum and Post Abortion Diagnoses with O.R. Procedures
+16,1,799-801,Splenic Procedures
+16,2,802-804,Other O.R. Procedures of the Blood and Blood Forming Organs
+17,1,820-822,Lymphoma and Leukemia with Major O.R. Procedures
+17,2,850,Acute Leukemia with Other Procedures
+17,3,823-825,Lymphoma and Non-Acute Leukemia with Other Procedures
+17,4,826-828,Myeloproliferative Disorders or Poorly Differentiated Neoplasms with Major O.R. Procedures
+17,5,829-830,Myeloproliferative Disorders or Poorly Differentiated Neoplasms with Other Procedures
+18,1,856-858,Postoperative or Post-Traumatic Infections with O.R. Procedures
+18,2,853-855,Infectious and Parasitic Diseases with O.R. Procedures
+19,1,876,O.R. Procedures with Principal Diagnosis of Mental Illness
+21,1,901-903,Wound Debridements for Injuries
+21,2,904-905,Skin Grafts for Injuries
+21,3,906,Hand Procedures for Injuries
+21,4,907-909,Other O.R. Procedures for Injuries
+22,1,927,Extensive Burns or Full Thickness Burns with MV >96 Hours
+22,2,928-929,Full Thickness Burn
+23,1,939-941,O.R. Procedures with Diagnoses of Other Contact with Health Services
+24,1,955,Craniotomy for Multiple Significant Trauma
+24,2,956,"Limb Reattachment, Hip and Femur Procedures for Multiple Significant Trauma"
+24,3,957-959,Other O.R. Procedures for Multiple Significant Trauma
+25,1,969-970,HIV with Extensive O.R. Procedures

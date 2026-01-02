@@ -1,0 +1,22 @@
+spec:
+  containers:
+    - name: empowerhealth
+      image: "<IMAGE_URL_FROM_REGISTRY>"
+      env:
+        DATA_STAGE: "@empowerhealth_norm_stage/normalized_tables"
+        STREAMLIT_SERVER_PORT: "8501"
+        SNOWFLAKE_STAGE_PATH: "@empowerhealth_norm_stage/normalized_tables"
+        SNOWFLAKE_AUTO_FETCH: "1"
+        # Authentication is provided by Snowflake-managed service identity.
+        # Do not supply account/user/password here; no credentials are needed in-container.
+      resources:
+        requests:
+          cpu: 1
+          memory: 2Gi
+      endpoints:
+        - name: http
+          port: 8501
+          public: true
+  # Add secrets here if needed, e.g., for OpenAI keys
+  secrets: []
+

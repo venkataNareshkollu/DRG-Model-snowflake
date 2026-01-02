@@ -1,0 +1,15 @@
+case_id,expected_status,expected_mdc,expected_path,expected_severity,expected_drg,actual_drg,actual_mdc,actual_path,actual_severity,status,notes,trace_reason
+TC04,OK,,PRE_MDC,,008,999,,MEDICAL,,FAIL,Pre-MDC DX,Medical DRG resolution failed: No NON_CC DRG found in candidate set [951] for MDC 23
+TC09,OK,01,SURGICAL,NON_CC,VALID_SURGICAL_DRG,999,,MEDICAL,,FAIL,Neuro surgical,No procedure-to-DRG mappings found for MDC 15 and procedures ['00B70ZZ']
+TC13,OK,06,SURGICAL,NON_CC,VALID_SURGICAL_DRG,395,06,MEDICAL,NON_CC,FAIL,GI polyp removal,All demographic constraints satisfied
+TC15,OK,08,SURGICAL,NON_CC,VALID_SURGICAL_DRG,999,,MEDICAL,,FAIL,Femur repair,Principal diagnosis S72001A does not map to any MDC
+TC17,OK,05,SURGICAL,NON_CC,VALID_SURGICAL_DRG,999,,MEDICAL,,FAIL,Vascular,No procedure-to-DRG mappings found for MDC 15 and procedures ['04V03DZ']
+TC26,OK,04,MEDICAL,NON_CC,VALID_MEDICAL_DRG,976,25,MEDICAL,NON_CC,FAIL,Respiratory,All demographic constraints satisfied
+TC27,OK,18,MEDICAL,NON_CC,VALID_MEDICAL_DRG,976,25,MEDICAL,NON_CC,FAIL,Sepsis,All demographic constraints satisfied
+TC28,OK,01,MEDICAL,NON_CC,VALID_MEDICAL_DRG,999,,MEDICAL,,FAIL,Neuro,Principal diagnosis G35 does not map to any MDC
+TC33,OK,05,MEDICAL,NON_CC,VALID_MEDICAL_DRG,999,,MEDICAL,,FAIL,Heart failure,"Medical DRG resolution failed: No NON_CC DRG found in candidate set [291, 292, 293, 791, 793] for MDC 15"
+TC34,OK,04,MEDICAL,MCC,VALID_MEDICAL_DRG,974,25,MEDICAL,MCC,FAIL,Pneumonia with MCC,All demographic constraints satisfied
+TC35,OK,04,MEDICAL,NON_CC,VALID_MEDICAL_DRG,976,25,MEDICAL,NON_CC,FAIL,Pneumonia POA=N suppresses MCC,All demographic constraints satisfied
+TC36,OK,05,MEDICAL,NON_CC,VALID_MEDICAL_DRG,999,,MEDICAL,,FAIL,AMI with CC suppressed by POA=N,"Medical DRG resolution failed: Ambiguous NON_CC resolution: 2 NON_CC DRGs found. DRGs: [282, 285]"
+TC37,OK,05,MEDICAL,MCC,VALID_MEDICAL_DRG,999,,MEDICAL,,FAIL,Heart failure with MCC,"Medical DRG resolution failed: Ambiguous MCC resolution: 2 MCC DRGs found. DRGs: [280, 283]"
+TC40,EXPECTED_999,04,MEDICAL,NON_CC,999,976,25,MEDICAL,NON_CC,FAIL,Age 0 adult DX -> demographic fail,All demographic constraints satisfied
